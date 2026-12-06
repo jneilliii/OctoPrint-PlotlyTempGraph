@@ -69,7 +69,7 @@ class PlotlytempgraphPlugin(octoprint.plugin.SettingsPlugin,
 	def get_assets(self):
 		return dict(
 			css=["css/spectrum.css", "css/PlotlyTempGraph.css"],
-			js=["js/spectrum.js", "js/ko.colorpicker.js", "js/plotly-latest.min.js", "js/plotlytempgraph.js"]
+			js=["js/spectrum.js", "js/ko.colorpicker.js", "js/plotly.min.js", "js/plotlytempgraph.js"]
 		)
 
 	def get_template_configs(self):
